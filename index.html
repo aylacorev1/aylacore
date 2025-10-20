@@ -1,0 +1,167 @@
+<!--
+  | Website personalizado para "Ayla Core"
+  | Design original por JstnLT (https://jstnlt.my.id)
+  | Criador: 98
+-->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ayla Core - Um bot anti-raid para Discord</title>
+    <link rel="stylesheet" href="assets/css/bulma.min.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+    <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/animations/scale.css" />
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+      integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <script src="assets/js/jquery-3.6.0.js"></script>
+  </head>
+  <body>
+    <!-- Back To Top Start -->
+    <a id="backtotop" data-tippy-content="Voltar ao topo.">
+      <i class="fa-solid fa-angle-up has-text-white fa-2xl mt-5"></i>
+    </a>
+    <!-- Back To Top End -->
+
+    <!-- Navbar Start -->
+    <nav
+      class="navbar is-fixed-top"
+      role="navigation"
+      aria-label="main navigation"
+    >
+      <div class="navbar-brand mt-2 mb-2">
+        <a class="navbar-item" href="#">
+          <strong>Ayla Core</strong>
+        </a>
+
+        <a
+          role="button"
+          class="navbar-burger has-text-white"
+          data-target="navMenu"
+          aria-label="menu"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="navbarBasicExample" class="navbar-menu">
+        <div class="navbar-start">
+          <a href="#" class="navbar-item is-tab">
+            Início
+          </a>
+
+          <a href="#features" class="navbar-item is-tab">
+            Recursos
+          </a>
+
+          <a href="#stats" class="navbar-item is-tab">
+            Estatísticas
+          </a>
+
+          <a href="#" class="navbar-item is-tab">
+            Documentação
+          </a>
+        </div>
+
+        <div class="navbar-end">
+          <a href="https://discord.gg/D4EmfCxg9A" class="navbar-item is-tab" target="_blank" data-tippy-content="Servidor no Discord">
+            <i class="fa-brands fa-discord"></i>
+          </a>
+
+          <a href="#" class="navbar-item is-tab" target="_blank" data-tippy-content="Repositório no GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Hero Section Start -->
+    <section class="hero bg-base is-fullheight">
+      <div class="hero-body">
+        <div class="">
+          <div class="columns">
+            <div class="column mr-6 mt-12" data-aos="fade-up">
+              <p class="title has-text-white has-text-weight-bold">
+                Tá na hora de adicionar a <span class="blurple">Ayla Core</span> ao seu servidor.
+              </p>
+              <p class="subtitle has-text-grey-light is-size-6 mt-3">
+                Ayla Core é um bot anti-raid leve, rápido e amigável — feito pra proteger sua comunidade sem complicação. Configure tudo pelo comando <strong>/painel</strong> e deixe o resto com a Ayla.
+              </p>
+              <div class="buttons">
+                <a 
+                  href="https://discord.com/oauth2/authorize?client_id=1429694336676790274&permissions=8&integration_type=0&scope=bot+applications.commands" 
+                  target="_blank" 
+                  class="button is-info" 
+                  data-tippy-content="Adicionar Ayla Core ao seu servidor">
+                  <strong>Adicionar ao Discord</strong>
+                </a>
+              </div>
+            </div>
+            <div class="column mt-6" data-aos="fade-left">
+              <img
+                class="image has-image-centered vert-move mt-4"
+                src="assets/img/relaunch_day.svg"
+                alt="imagem hero da Ayla Core"
+                style="width: 20rem;"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="has-text-centered" data-tippy-content="Role para baixo">
+        <a href="#features"
+          ><i
+            class="fa-solid fa-circle-chevron-down fa-lg vert-move2 has-text-white"
+          ></i
+        ></a>
+      </div>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- Footer Section Start -->
+    <footer class="footer bg-base">
+      <div class="content has-text-centered has-text-white">
+        <div class="mb-2">
+          <a href="https://discord.gg/D4EmfCxg9A" class="has-text-white" target="_blank" data-tippy-content="Servidor no Discord">
+            <i class="fa-brands fa-discord"></i>
+          </a>
+          &nbsp; &nbsp;
+          <a href="#" class="has-text-white" target="_blank" data-tippy-content="Repositório no GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+
+        <p>
+          <span class="has-text-weight-bold">Ayla Core</span><br />
+          &copy; <span id="cp-year"></span> Copyright 98. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+    <!-- Footer Section End -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/@popperjs/core@2"></script>
+    <script src="https://unpkg.com/tippy.js@6"></script>
+    <script src="assets/js/script.js"></script>
+
+    <script>
+      // Atualiza o ano automaticamente
+      document.addEventListener("DOMContentLoaded", function () {
+        const yearEl = document.getElementById("cp-year");
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>
